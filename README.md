@@ -131,10 +131,7 @@ I build and test backend applications and RESTful services using Java, Spring Bo
     <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postman&theme=light">
     <img src="https://skillicons.dev/icons?i=postman&theme=dark" width="48" height="48" alt="Postman" title="Postman" />
   </picture>&nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=jira&theme=light">
-    <img src="https://skillicons.dev/icons?i=jira&theme=dark" width="48" height="48" alt="Jira" title="Jira" />
-  </picture>&nbsp;
+  <img src="https://cdn.simpleicons.org/jira/0052CC" width="48" height="48" alt="Jira" title="Jira" />&nbsp;
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vscode&theme=light">
     <img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="48" height="48" alt="VS Code" title="VS Code" />
